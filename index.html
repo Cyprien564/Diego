@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ma premi?re page valid?e en html</title>
+    <meta charset="UTF-8">
+</head>
+<body style="background-color:aqua">
+
+  <h1>STATION METEO URGENCE</h1>
+  <label>entrer la temperature</label>
+<input type="text" name="temp?rature" id="temp"></input>
+</br>
+<label>entrer la vitesse du vent</label>
+<input type="text" name="vitesse" id="vit"></input>
+</br>
+<button onclick="exe()">ok</button>
+<p id="para"></p>
+<p id="par"></p>
+
+
+<script>
+function exe(){
+  let valeur=document.getElementById("temp").value;
+ affiche=document.getElementById("para");
+affiche.innerText="Temperature :"+valeur+"°C";
+let valeu=document.getElementById("vit").value;
+affich=document.getElementById("par");
+affich.innerText="Vitesse de vent:"+valeu+"Km/h";
+if (valeu>50) {
+   alert("Attention , la vitesse du vent dépasse 50km/h , il y a un Cyclone");
+};
+}
+
+
+</script>
+
+</body>
+</html>
